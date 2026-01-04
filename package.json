@@ -1,0 +1,12 @@
+{
+  "name": "chatproxy",
+  "version": "1.0.0",
+  "description": "Proxy serverless Qualtrics → ChatGPT",
+  "type": "module",
+  "scripts": {
+    "vercel-build": "echo 'No build required'"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
